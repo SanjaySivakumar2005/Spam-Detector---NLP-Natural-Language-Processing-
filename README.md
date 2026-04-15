@@ -1,8 +1,8 @@
-# Spam Message Detector 🔍
+# Spam Message Detector 
 
 A comprehensive machine learning project that classifies SMS and email messages as spam or ham (not spam) using Naive Bayes and Logistic Regression algorithms.
 
-## Features 🚀
+## Features 
 
 - **Dual Model Approach**: Uses both Naive Bayes and Logistic Regression for comparison
 - **Text Preprocessing**: Advanced text cleaning and feature extraction
@@ -11,7 +11,7 @@ A comprehensive machine learning project that classifies SMS and email messages 
 - **Comprehensive Visualizations**: Detailed performance metrics and charts
 - **Real-time Predictions**: Get instant spam/ham classification with confidence scores
 
-## Project Structure 📁
+## Project Structure 
 
 ```
 Spam Detector/
@@ -25,7 +25,7 @@ Spam Detector/
 └── data/               # Dataset files
 ```
 
-## Installation 🛠️
+## Installation 
 
 1. **Clone or download the project**
 2. **Install dependencies:**
@@ -33,7 +33,7 @@ Spam Detector/
    pip install -r requirements.txt
    ```
 
-## Quick Start 🏃‍♂️
+## Quick Start 
 
 ### Option 1: Command Line Interface
 
@@ -61,7 +61,7 @@ python data_loader.py
 
 This creates `sample_spam.csv` and `email_spam.csv` for testing.
 
-## Dataset Format 📊
+## Dataset Format 
 
 Your CSV file should have:
 - `text` column: The message content
@@ -74,7 +74,7 @@ text,target
 "Hey, how are you doing today?",0
 ```
 
-## Usage Examples 💡
+## Usage Examples 
 
 ### Command Line Usage
 
@@ -103,7 +103,7 @@ print(f"Confidence: {result['confidence']:.2%}")
 3. **Batch Analysis**: Upload CSV files for bulk analysis
 4. **Model Info**: Detailed information about algorithms
 
-## Model Performance 📈
+## Model Performance 
 
 Typical performance on SMS Spam Collection dataset:
 
@@ -112,7 +112,7 @@ Typical performance on SMS Spam Collection dataset:
 | Naive Bayes          | ~97%     | ~96%      | ~97%   | ~96%     |
 | Logistic Regression  | ~98%     | ~97%      | ~98%   | ~97%     |
 
-## Algorithms Explained 🤖
+## Algorithms Explained 
 
 ### Naive Bayes
 - **Type**: Probabilistic classifier
@@ -126,7 +126,7 @@ Typical performance on SMS Spam Collection dataset:
 - **Strength**: Interpretable, probabilistic outputs
 - **Use Case**: When you need feature importance analysis
 
-## Feature Engineering 🔧
+## Feature Engineering 
 
 ### Text Preprocessing
 1. **Lowercase conversion**
@@ -140,7 +140,7 @@ Typical performance on SMS Spam Collection dataset:
   - IDF (Inverse Document Frequency): Word rarity across dataset
   - Combined score gives word importance
 
-## Visualizations 📊
+## Visualizations 
 
 The project includes comprehensive visualizations:
 
@@ -151,7 +151,7 @@ The project includes comprehensive visualizations:
 - **ROC Curves**: True positive vs false positive rates
 - **Feature Importance**: Top spam/ham indicator words
 
-## File Descriptions 📄
+## File Descriptions 
 
 ### `main.py`
 - Core spam detection class
@@ -175,7 +175,7 @@ The project includes comprehensive visualizations:
 - Performance metrics visualization
 - Word clouds and feature importance
 
-## Advanced Features 🎯
+## Advanced Features 
 
 ### Model Persistence
 - Trained models are saved to `models/` directory
@@ -192,7 +192,7 @@ The project includes comprehensive visualizations:
 - CSV upload support
 - Results download functionality
 
-## Troubleshooting 🔧
+## Troubleshooting 
 
 ### Common Issues
 
@@ -221,7 +221,7 @@ The project includes comprehensive visualizations:
    - Use subset of data for testing
    - Consider more efficient algorithms
 
-## Contributing 🤝
+## Contributing 
 
 1. Fork the project
 2. Create a feature branch
@@ -229,11 +229,11 @@ The project includes comprehensive visualizations:
 4. Add tests if applicable
 5. Submit a pull request
 
-## License 📄
+## License 
 
 This project is open source and available under the MIT License.
 
-## Acknowledgments 🙏
+## Acknowledgments 
 
 - **SMS Spam Collection Dataset**: UCI Machine Learning Repository
 - **Scikit-learn**: Machine learning library
@@ -242,6 +242,10 @@ This project is open source and available under the MIT License.
 
 ---
 
-**Happy Spam Detecting! 🎉**
+**Happy Spam Detecting! **
 
 For questions or issues, please refer to the code documentation or create an issue in the project repository.
+<img width="591" height="847" alt="Screenshot 2026-04-15 at 10 18 27 AM" src="https://github.com/user-attachments/assets/f2cec5e5-6afb-4223-b102-68ca49271b4b" />
+<img width="1678" height="1003" alt="Screenshot 2026-04-15 at 10 09 16 AM" src="https://github.com/user-attachments/assets/286839a3-6dfa-4446-815b-eee55cc0baf0" />
+<img width="1657" height="879" alt="Screenshot 2026-04-15 at 10 17 56 AM" src="https://github.com/user-attachments/assets/8daebe6d-e952-4322-b241-28b18be9c0c8" />
+
